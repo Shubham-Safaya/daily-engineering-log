@@ -3,7 +3,7 @@
 
 *A book assembling itself in public, one weekly essay at a time, by Shubham Safaya.*
 
-*Manuscript regenerated 2026-12-15 10:54 UTC.*
+*Manuscript regenerated 2026-12-21 21:45 UTC.*
 
 ---
 
